@@ -6,6 +6,7 @@ I’m building a small project each day to practice instrumentation, automation 
 | Day | Project | Tools | Engineering question |
 | --- | --- | --- | --- |
 | 01 | [Voltage Divider Engineering Calculator](Day-01-Voltage-Divider/) | Python 3 | Can two dividers give the same output voltage while dissipating very different amounts of power? |
+| 02 | [Arduino Serial Command Console](Day-02-Serial-Command-Console/) | Arduino C++ | How can a controller accept mixed-case commands and recover from invalid input? |
 
 ## Day 01 highlight
 
