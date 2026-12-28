@@ -1,15 +1,42 @@
-# 57 Days of Engineering
-**Azhar Ramadhan · Electronics Engineering · Politeknik Negeri Bandung**
+![57 Days of Engineering by Azhar Ramadhan at POLBAN — instrumentation, control and robotics](docs/engineering.svg)
 
-I’m building a small project each day to practice instrumentation, automation and control. Each entry includes the source code, a reproducible example and a note on what I learned from testing.
+**[Project index](#project-index) · [Latest project](Day-02-Serial-Command-Console/) · [Test results](Day-02-Serial-Command-Console/test-results.md)**
 
-| Day | Project | Tools | Engineering question |
-| --- | --- | --- | --- |
-| 01 | [Voltage Divider Engineering Calculator](Day-01-Voltage-Divider/) | Python 3 | Can two dividers give the same output voltage while dissipating very different amounts of power? |
-| 02 | [Arduino Serial Command Console](Day-02-Serial-Command-Console/) | Arduino C++ | How can a controller accept mixed-case commands and recover from invalid input? |
+I’m Azhar Ramadhan, a D4 Electronics Engineering student at Politeknik Negeri Bandung. I’m building 57 small projects to practice troubleshooting, from checking a resistor rating to tracing what a controller receives over a serial connection.
 
-## Day 01 highlight
+## Project index
 
-At 12 V, both a 2 kΩ / 4 kΩ pair and a 100 Ω / 200 Ω pair produce 8 V with no load. The second pair draws **20 times the current** and dissipates **480 mW instead of 24 mW**. That difference matters when choosing resistor ratings.
+**2 of 57 projects published** · Each project includes setup instructions, a worked example and verification notes.
 
-[Read the test results](Day-01-Voltage-Divider/README.md) · [View the code](Day-01-Voltage-Divider/main.py) · [See a terminal run](Day-01-Voltage-Divider/example.txt)
+| Day | Project | Source | Evidence |
+| :-- | :-- | :-- | :-- |
+| 01 | [Voltage Divider Engineering Calculator](Day-01-Voltage-Divider/) | [Python](Day-01-Voltage-Divider/main.py) | [7 test cases](Day-01-Voltage-Divider/README.md#verification) · [Terminal run](Day-01-Voltage-Divider/example.txt) |
+| 02 | [Arduino Serial Command Console](Day-02-Serial-Command-Console/) | [Arduino C++](Day-02-Serial-Command-Console/SerialCommandConsole.ino) | [10 local checks](Day-02-Serial-Command-Console/test-results.md) |
+
+## What the tests revealed
+
+### 01 · Same voltage, 20 times the power
+
+Both dividers produced **8 V** from a 12 V supply with no load. Scaling both resistors down by a factor of 20 preserved the voltage ratio and increased the current by the same factor.
+
+| R1 / R2 | Current | Total power | R2 at a 0.25 W rating |
+| :-- | --: | --: | --: |
+| 2 kΩ / 4 kΩ | 2 mA | 24 mW | 6.4% |
+| 100 Ω / 200 Ω | 40 mA | 480 mW | **128%** |
+
+[See how unequal ratings exposed a bug →](Day-01-Voltage-Divider/README.md#what-i-learned)
+
+### 02 · Can the console recover after an invalid command?
+
+The parser echoed each line, rejected an unknown command and accepted the next valid command without a reset.
+
+```text
+Received  : AZHAR
+ERROR: Unknown Command
+Received  : PING
+PONG
+```
+
+A local C++ test harness checked the parser. In Wokwi, I tested the serial echo separately.
+
+[Explore the UART timing diagram →](Day-02-Serial-Command-Console/README.md#uart-timing)

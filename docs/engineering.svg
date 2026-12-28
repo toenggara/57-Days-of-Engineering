@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="282" viewBox="0 0 1100 282">
+<title>57 Days of Engineering by Azhar Ramadhan</title>
+<rect width="1100" height="282" rx="20" fill="#0d2033"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#f0f6ff"><path d="M616 32v216M640 32v216M664 32v216M688 32v216M712 32v216M736 32v216M760 32v216M784 32v216M808 32v216M832 32v216M856 32v216M880 32v216M904 32v216M928 32v216M952 32v216M976 32v216M1000 32v216M616 32h384M616 56h384M616 80h384M616 104h384M616 128h384M616 152h384M616 176h384M616 200h384M616 224h384M616 248h384" fill="none" stroke="#234157" stroke-width="1" stroke-linejoin="round"/>
+<path d="M616 140H1000M808 32V248" fill="none" stroke="#456176" stroke-width="1" stroke-linejoin="round"/>
+<path d="M616 199H664V80H1000" fill="none" stroke="#ffbf67" stroke-width="3" stroke-linejoin="round"/>
+<path d="M616 199H664C682 199 691 48 733 48S784 99 819 99S861 70 895 70S940 84 959 84S987 80 1000 80" fill="none" stroke="#67ebc4" stroke-width="5" stroke-linejoin="round"/>
+<text x="44" y="57" font-size="18" fill="#67ebc4" font-weight="700" text-anchor="start">AZHAR RAMADHAN     /     POLBAN</text>
+<text x="40" y="130" font-size="59" fill="#f0f6ff" font-weight="700" text-anchor="start">57 Days of</text>
+<text x="40" y="195" font-size="59" fill="#f0f6ff" font-weight="700" text-anchor="start">Engineering</text>
+<text x="44" y="246" font-size="21" fill="#aec7da" font-weight="400" text-anchor="start">Instrumentation   •   Control   •   Robotics</text>
+<text x="1033" y="80" font-size="18" fill="#ffbf67" font-weight="700" text-anchor="start">SP</text>
+<text x="1033" y="113" font-size="18" fill="#67ebc4" font-weight="700" text-anchor="start">PV</text>
+</g>
+</svg>

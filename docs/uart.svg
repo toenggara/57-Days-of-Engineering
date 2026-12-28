@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="246" viewBox="0 0 1100 246">
+<title>UART 8N1 frame for ASCII P at 9600 baud, least significant bit first</title>
+<rect width="1100" height="246" rx="20" fill="#0d2033"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#f0f6ff"><text x="38" y="43" font-size="21" fill="#67ebc4" font-weight="700" text-anchor="start">02   /   ASCII P    •    0x50</text>
+<text x="1060" y="43" font-size="21" fill="#aec7da" font-weight="400" text-anchor="end">9600 baud    /    8N1</text>
+<path d="M110 78v88M198 78v88M286 78v88M374 78v88M462 78v88M550 78v88M638 78v88M726 78v88M814 78v88M902 78v88M990 78v88M110 78h880M110 166h880" fill="none" stroke="#234157" stroke-width="1" stroke-linejoin="round"/>
+<path d="M34 78H110V166h88V166h88V166h88V166h88V166h88V78h88V166h88V78h88V166h88V78h88H1060" fill="none" stroke="#67ebc4" stroke-width="4" stroke-linejoin="round"/>
+<text x="154" y="214" font-size="20" fill="#ffbf67" font-weight="700" text-anchor="middle">Start</text>
+<text x="154" y="132" font-size="23" fill="#f0f6ff" font-weight="700" text-anchor="middle">0</text>
+<text x="242" y="214" font-size="20" fill="#aec7da" font-weight="700" text-anchor="middle">D0</text>
+<text x="242" y="132" font-size="23" fill="#f0f6ff" font-weight="700" text-anchor="middle">0</text>
+<text x="330" y="214" font-size="20" fill="#aec7da" font-weight="700" text-anchor="middle">D1</text>
+<text x="330" y="132" font-size="23" fill="#f0f6ff" font-weight="700" text-anchor="middle">0</text>
+<text x="418" y="214" font-size="20" fill="#aec7da" font-weight="700" text-anchor="middle">D2</text>
+<text x="418" y="132" font-size="23" fill="#f0f6ff" font-weight="700" text-anchor="middle">0</text>
+<text x="506" y="214" font-size="20" fill="#aec7da" font-weight="700" text-anchor="middle">D3</text>
+<text x="506" y="132" font-size="23" fill="#f0f6ff" font-weight="700" text-anchor="middle">0</text>
+<text x="594" y="214" font-size="20" fill="#aec7da" font-weight="700" text-anchor="middle">D4</text>
+<text x="594" y="132" font-size="23" fill="#f0f6ff" font-weight="700" text-anchor="middle">1</text>
+<text x="682" y="214" font-size="20" fill="#aec7da" font-weight="700" text-anchor="middle">D5</text>
+<text x="682" y="132" font-size="23" fill="#f0f6ff" font-weight="700" text-anchor="middle">0</text>
+<text x="770" y="214" font-size="20" fill="#aec7da" font-weight="700" text-anchor="middle">D6</text>
+<text x="770" y="132" font-size="23" fill="#f0f6ff" font-weight="700" text-anchor="middle">1</text>
+<text x="858" y="214" font-size="20" fill="#aec7da" font-weight="700" text-anchor="middle">D7</text>
+<text x="858" y="132" font-size="23" fill="#f0f6ff" font-weight="700" text-anchor="middle">0</text>
+<text x="946" y="214" font-size="20" fill="#ffbf67" font-weight="700" text-anchor="middle">Stop</text>
+<text x="946" y="132" font-size="23" fill="#f0f6ff" font-weight="700" text-anchor="middle">1</text>
+<text x="65" y="133" font-size="19" fill="#aec7da" font-weight="400" text-anchor="middle">Idle</text>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="334" viewBox="0 0 1100 334">
+<title>Unloaded 12 V divider with R1 of 100 ohms and R2 of 200 ohms</title>
+<rect width="1100" height="334" rx="20" fill="#0d2033"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#f0f6ff"><text x="40" y="49" font-size="20" fill="#67ebc4" font-weight="700" text-anchor="start">01   /   UNLOADED DIVIDER</text>
+<path d="M46 105H196l7 -13 14 26 14 -26 14 26 14 -26 14 26 7 -13H521M398 105V140l-13 7 26 14 -26 14 26 14 -26 14 26 14 -13 7V266H46" fill="none" stroke="#f0f6ff" stroke-width="4" stroke-linejoin="round"/>
+<path d="M46 105V153M46 217V266M398 266V279M377 279H419M384 287H412M391 295H405" fill="none" stroke="#f0f6ff" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="46" cy="185" r="32" fill="none" stroke="#f0f6ff" stroke-width="3"/><circle cx="398" cy="105" r="7" fill="#67ebc4"/><text x="46" y="180" font-size="19" fill="#f0f6ff" font-weight="700" text-anchor="middle">+</text>
+<text x="46" y="204" font-size="19" fill="#f0f6ff" font-weight="700" text-anchor="middle">−</text>
+<text x="95" y="193" font-size="24" fill="#f0f6ff" font-weight="400" text-anchor="start">12 V</text>
+<text x="235" y="80" font-size="20" fill="#f0f6ff" font-weight="400" text-anchor="middle">R1   100 Ω</text>
+<text x="432" y="193" font-size="20" fill="#f0f6ff" font-weight="400" text-anchor="start">R2   200 Ω</text>
+<text x="428" y="90" font-size="23" fill="#67ebc4" font-weight="700" text-anchor="start">8 V out</text>
+<text x="433" y="275" font-size="18" fill="#aec7da" font-weight="400" text-anchor="start">0 V</text>
+<path d="M595 38V296" fill="none" stroke="#34516a" stroke-width="2" stroke-linejoin="round"/>
+<text x="644" y="58" font-size="20" fill="#aec7da" font-weight="700" text-anchor="start">POWER DISSIPATION</text>
+<text x="640" y="122" font-size="48" fill="#f0f6ff" font-weight="700" text-anchor="start">480 mW</text>
+<path d="M644 162H774" fill="none" stroke="#ffbf67" stroke-width="20" stroke-linejoin="round"/>
+<path d="M774 162H1034" fill="none" stroke="#67ebc4" stroke-width="20" stroke-linejoin="round"/>
+<text x="644" y="215" font-size="23" fill="#ffbf67" font-weight="700" text-anchor="start">R1    160 mW</text>
+<text x="644" y="253" font-size="23" fill="#67ebc4" font-weight="700" text-anchor="start">R2    320 mW</text>
+<text x="644" y="294" font-size="19" fill="#aec7da" font-weight="400" text-anchor="start">Same current through both resistors</text>
+</g>
+</svg>

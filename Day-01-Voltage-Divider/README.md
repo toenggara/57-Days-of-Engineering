@@ -1,8 +1,12 @@
 # Day 01 · Voltage Divider Engineering Calculator
 
-[57 Days of Engineering](../README.md) / **Azhar Ramadhan**
+[← Project index](../README.md) · [Python source](main.py) · [Verification](#verification) · [Day 02 →](../Day-02-Serial-Command-Console/)
 
 I built a Python command-line calculator to check the output voltage of an unloaded DC divider and compare each resistor’s power dissipation with its own rating.
+
+![Unloaded 12 V divider with 100 Ω and 200 Ω resistors. Output is 8 V and total dissipation is 480 mW.](../docs/divider.svg)
+
+**Why check both ratings?** In the [worked example](#worked-example), R2 dissipates twice as much power as R1, yet R1 is closer to its limit.
 
 ## Run the calculator
 
@@ -26,7 +30,7 @@ The calculator asks again for an invalid field. Enter `Y` for another calculatio
 
 ## Worked example
 
-The two resistors carry 12 V / 300 Ω = **0.04 A**. The voltage across R2 is **8 V**, measured relative to ground.
+Both resistors carry the same current of 12 V / 300 Ω = **0.04 A**. The voltage across R2 is **8 V**, measured relative to ground.
 
 | Component | Voltage drop | Dissipation | Rated power | Utilization | Status |
 | --- | ---: | ---: | ---: | ---: | --- |
